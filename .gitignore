@@ -1,0 +1,18 @@
+# Local credentials and runtime data (never commit)
+.env
+.env.*
+config.json
+session.json
+*.cookie
+*.cookies
+*.log
+*.tmp
+*.zip
+
+# Editor / OS noise
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+node_modules/

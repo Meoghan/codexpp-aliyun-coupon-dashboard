@@ -1,0 +1,47 @@
+{
+  "id": "aliyun-coupon-dashboard",
+  "name": "阿里云额度",
+  "version": "1.2.0",
+  "description": "只读查看阿里云账户额度剩余、总额度和每日抵扣记录。AccessKey 在本扩展设置中保存，不经过模型。",
+  "icon": "assets/icon.svg",
+  "preview": "assets/preview.png",
+  "screenshots": [
+    "assets/preview.png"
+  ],
+  "homepage": "https://github.com/Meoghan/codexpp-aliyun-coupon-dashboard",
+  "repository": "Meoghan/codexpp-aliyun-coupon-dashboard",
+  "license": "MIT",
+  "engines": {
+    "codexpp": 1
+  },
+  "renderer": [
+    "renderer.js"
+  ],
+  "backend": {
+    "script": "backend/main.mjs"
+  },
+  "config": {
+    "refreshSeconds": {
+      "type": "number",
+      "title": "自动刷新间隔（秒）",
+      "description": "阿里云额度页面打开时按此间隔自动刷新，手动刷新不受限制。",
+      "min": 15,
+      "max": 600,
+      "default": 60
+    }
+  },
+  "permissions": {
+    "routes": []
+  },
+  "author": "Meoghan",
+  "keywords": [
+    "alibaba-cloud",
+    "coupon",
+    "voucher",
+    "quota",
+    "usage",
+    "bill",
+    "billing",
+    "codexpp-extension"
+  ]
+}
